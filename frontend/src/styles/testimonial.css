@@ -1,0 +1,17 @@
+.testimonial{
+    background:#e2e8f0;
+    padding:80px 10%;
+    text-align:center;
+}
+
+.testimonial h2{
+    margin-bottom:30px;
+}
+
+.testimonial-box{
+    background:white;
+    margin:20px auto;
+    max-width:700px;
+    padding:25px;
+    border-radius:10px;
+}

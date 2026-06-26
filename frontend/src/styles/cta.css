@@ -1,0 +1,17 @@
+.cta{
+    padding:80px 20px;
+    text-align:center;
+    background:#2563eb;
+    color:white;
+}
+
+.cta button{
+    margin-top:25px;
+    padding:15px 30px;
+    border:none;
+    border-radius:8px;
+    font-size:18px;
+    background:white;
+    color:#2563eb;
+    font-weight:bold;
+}
